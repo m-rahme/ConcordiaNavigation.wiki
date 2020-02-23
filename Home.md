@@ -9,8 +9,25 @@
 ConNavigation is a mobile and tablet application that allows the user to better navigate in and around Concordia University's Loyola and Sir George Williams campuses. The software provides outdoor and indoor directions to users who are unfamiliar with Concordia university's buildings and campuses, such as newly admitted students and school visitors. Users who are better acquainted with the university's ins and outs will make use of our app to find the shortest path from their starting and ending locations and to explore points of interest within Concordia buildings and their surroundings. The application also provides different means of transportation in between the two main campuses - Loyola and Sir George Williams.
 </p>
 <h2>Sprint 1</h2>
-<p></p>
+<p>User stories implemented:</p>
+<ul>
+<li>Epic S-1: As a user, I want to be able to see my current location.</li>
+<li>S-1.1: As a user, I want to be able to see my location on campus.</li>
+<li>S-1.2: As a user, I want to see the building I am currently in.</li>
+<li>S-1.3: As a user, I want to switch between the Loyola and SGW campuses.</li>
+<li>S-1.4: As a user, I want to be able to see campus buildings highlighted.</li>
+</ul>
 <h2>Sprint 2</h2>
-<p></p>
-
-<p><i>This wiki is a work in progress, and parts of it may still be under construction.</i></p>
+<p>User stories planned:</p>
+<ul>
+<li>S-2: As a user, I want to be able to see campus building information when I hover over Concordia buildings.</li>
+<li>Epic S-3: As a user, I want to be able to get outdoor directions.</li>
+<li>S-3.1: As a user, I want to be able to select a start location and a Concordia end destination in order to get directions.</li>
+<li>S-3.2: As a user, I want to be able to obtain directions to my destination starting at my current location.</li>
+<li>S-3.3: As a user, I want to know if I’m able to make the next shuttle bus between campuses.</li>
+<li>S-3.4: As a user, I want to be able to choose a method of transportation among given options.</li>
+<li>S-4: As a user, I want to be able to switch the language between English and French.</li>
+<li>S-5: As a user, I want to be able to switch between landscape mode and portrait mode.</li>
+<li>S-6: As a user, I want to be able to use the application in colourblind mode.</li>
+</ul>
+<p><i><br>This wiki is a work in progress, and parts of it may still be under construction.</i></p>
