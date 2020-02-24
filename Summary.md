@@ -1,0 +1,3 @@
+<h1>Summary</h1>
+<p>The status of the navigation mobile app for Concordia university, ConNavigation, is currently at Sprint 2. The team is currently working on the software implementation of the user stories for the second iteration of the project. As far as Sprint 1 goes, each user story allocated for the first iteration has been implemented and is functional in the current version of the mobile application. A third and fourth Sprint are expected until the release of the complete mobile application.</p>
+<p><i><br>This wiki is a work in progress, and parts of it may still be under construction.</i></p>
