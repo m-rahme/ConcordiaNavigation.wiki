@@ -8,3 +8,8 @@ _Below are some useful coding standards you should abide by._
 
 _example commit message_ (`origin/dev <- origin/feature/26-landscape-ui`)
 ```
+close #26 - Landscape Mode UI updates
+
+Updated UI elements to be more responsive and keep the same layout when swapping to landscape.
+etc.....
+```
