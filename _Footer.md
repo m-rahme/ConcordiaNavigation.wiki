@@ -1,1 +1,20 @@
-SOEN390 Concordia
+[**Wiki Home**](https://github.com/MichelRahme/ConcordiaNavigation/wiki)
+
+## Coding Conventions & Contribution Guidelines
+_Below are some useful coding standards you should abide by._
+- Make sure all user stories and epics you work on have an acceptance criteria section. _[example](https://github.com/MichelRahme/ConcordiaNavigation/issues/25)_
+- Create short descriptive branches per user story / feature. (ex: `feature/84-map-directions` or `hotfix/12-location-provider`)
+- Write descriptive commits that reference issues, as simple as using `#<issue id>` in your message.
+- Where possible, aka at your last commit for a certain issue, specify commit keywords `fixes #x` at the start of commits related to bugs and `closes #x - ` for features and enhancements.
+- Make sure your commit passed CI before opening a PR.
+- Write informative but concise PR descriptions *[example](https://github.com/MichelRahme/ConcordiaNavigation/pull/99)*
+
+_example commit message_
+```
+fixes #26 - Landscape Mode UI updates
+
+Updated UI elements to be more responsive and keep the same layout when swapping to landscape.
+etc.....
+```
+
+
