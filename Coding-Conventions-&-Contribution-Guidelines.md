@@ -1,4 +1,3 @@
-## Coding Conventions & Contribution Guidelines
 _Below are some useful coding standards you should abide by._
 - Make sure all user stories and epics you work on have an acceptance criteria section. _[example](https://github.com/MichelRahme/ConcordiaNavigation/issues/25)_
 - Create short descriptive branches per user story / feature. (ex: `feature/84-map-directions` or `hotfix/12-location-provider`)
