@@ -8,6 +8,7 @@ _Below are some useful coding standards you should abide by._
 - Where possible, aka at your last commit for a certain issue, specify commit keywords `fix #x - ` at the start of commits related to bugs and `close #x - ` for features and enhancements.
 - Make sure your commit passed local tests and TravisCI before opening a PR.
 - Write informative but concise PR descriptions *[example](https://github.com/MichelRahme/ConcordiaNavigation/pull/99)*
+- PRs should target dev first and not be directly merged into master
 
 _example commit message_ (`origin/dev <- origin/feature/26-landscape-ui`)
 ```
