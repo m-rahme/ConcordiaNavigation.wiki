@@ -38,3 +38,9 @@
 2. External "package:" imports
 3. Other "package:" imports
 4. exports
+
+# Formatting
+
+## Comments
+
+It is preferred to begin documentation comments with three slashes: "///". Using /// on consecutive lines has the same effect as a multi-line comment.
