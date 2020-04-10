@@ -43,7 +43,11 @@
 
 ### Comments
 
-It is preferred to begin documentation comments with three slashes: `///`. Using `///` on consecutive lines has the same effect as a multi-line comment.
+* Single-Line comments are denoted with a double slash `//`. These comments are used for quickly describing the functionality of a method
+
+* Multi-Line comments are used when description of functionality is too long for one line, and are enclosed with `/* */`
+
+* Documentation comments are for describing the functionality of files or classes, and are denoted with a triple slash `///`. Consecutive lines of documentation comments are treated like a multi-line comment.
 
 ### Filenames
 
