@@ -13,3 +13,5 @@ close #26 - Landscape Mode UI updates
 Updated UI elements to be more responsive and keep the same layout when swapping to landscape.
 etc.....
 ```
+
+- Make sure your class names are descriptive and concise.
