@@ -1,4 +1,4 @@
-<h2>Sprint 1</h2>
+
 <p>User stories implemented:</p>
 <ul>
     <li>Epic S-1: As a user, I want to be able to see my current location.</li>
