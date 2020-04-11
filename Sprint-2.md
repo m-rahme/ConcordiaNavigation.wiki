@@ -1,4 +1,4 @@
-<h2>Sprint 2</h2>
+
 <p>User stories implemented:</p>
 <ul>
     <li>S-2: As a user, I want to be able to see campus building information when I hover over Concordia buildings.</li>
