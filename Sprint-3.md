@@ -1,4 +1,4 @@
-<h2>Sprint 3</h2>
+
 <p>User stories planned:</p>
 <ul>
     <li>Epic S-3: As a user, I want to be able to get outdoor directions.</li>
