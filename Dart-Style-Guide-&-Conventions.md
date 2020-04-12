@@ -49,6 +49,9 @@
 
 * Documentation comments are for describing the functionality of files or classes, and are denoted with a triple slash `///`. Consecutive lines of documentation comments are treated like a multi-line comment.
 
+* Flow control statements, such as if statements, should be encased with curly braces `{}`
+If the flow control statement fits entirely on one line ( `if (true) counter ++;` ) then it is up to the programmer's preference to use curly braces or not. 
+
 ### Filenames
 
 Filenames should be written `lower_case_with_underscores`
