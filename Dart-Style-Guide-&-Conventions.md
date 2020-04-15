@@ -36,8 +36,9 @@
 **Preferred placement of directives**
 1. "dart:" imports
 2. External "package:" imports
-3. Other "package:" imports
-4. exports
+3. Relative imports
+4. Other "package:" imports
+5. exports
 
 # Formatting
 
